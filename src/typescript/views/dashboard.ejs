@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>临床路径遵从度可视化看板</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: #f5f7fa;
+            color: #333;
+        }
+        .navbar {
+            background: #2c3e50;
+            color: white;
+            padding: 1rem 2rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .navbar h1 {
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        .stat-card {
+            background: white;
+            border-radius: 8px;
+            padding: 1.5rem;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        .stat-card h3 {
+            font-size: 0.875rem;
+            color: #666;
+            margin-bottom: 0.5rem;
+        }
+        .stat-card .value {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2c3e50;
+        }
+        .stat-card .value.good { color: #27ae60; }
+        .stat-card .value.warning { color: #f39c12; }
+        .stat-card .value.danger { color: #e74c3c; }
+        .charts-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        @media (max-width: 1024px) {
+            .charts-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        .chart-card {
+            background: white;
+            border-radius: 8px;
+            padding: 1.5rem;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        .chart-card h2 {
+            font-size: 1.125rem;
+            margin-bottom: 1rem;
+            color: #2c3e50;
+        }
+        .chart-content {
+            width: 100%;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #fafafa;
+            border-radius: 4px;
+        }
+        .chart-content svg {
+            max-width: 100%;
+            max-height: 100%;
+        }
+        .table-card {
+            background: white;
+            border-radius: 8px;
+            padding: 1.5rem;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        .table-card h2 {
+            font-size: 1.125rem;
+            margin-bottom: 1rem;
+            color: #2c3e50;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            text-align: left;
+            padding: 0.75rem;
+            border-bottom: 1px solid #eee;
+        }
+        th {
+            font-weight: 600;
+            color: #666;
+            font-size: 0.875rem;
+        }
+        .compliance-rate {
+            font-weight: 600;
+        }
+        .compliance-rate.good { color: #27ae60; }
+        .compliance-rate.warning { color: #f39c12; }
+        .compliance-rate.danger { color: #e74c3c; }
+        .loading {
+            text-align: center;
+            padding: 2rem;
+            color: #666;
+        }
+        .error {
+            text-align: center;
+            padding: 2rem;
+            color: #e74c3c;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <h1>🏥 临床路径遵从度可视化看板</h1>
+    </nav>
+
+    <div class="container">
+        <% if (report) { %>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>总案例数</h3>
+                    <div class="value"><%= report.total_cases || 0 %></div>
+                </div>
+                <div class="stat-card">
+                    <h3>平均遵从率</h3>
+                    <div class="value <%= (report.avg_compliance_rate || 0) >= 0.8 ? 'good' : (report.avg_compliance_rate || 0) >= 0.6 ? 'warning' : 'danger' %>">
+                        <%= ((report.avg_compliance_rate || 0) * 100).toFixed(1) %>%
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <h3>偏差案例数</h3>
+                    <div class="value danger"><%= report.deviated_cases || 0 %></div>
+                </div>
+                <div class="stat-card">
+                    <h3>涉及科室数</h3>
+                    <div class="value"><%= report.departments ? report.departments.length : 0 %></div>
+                </div>
+            </div>
+
+            <div class="charts-grid">
+                <div class="chart-card">
+                    <h2>📊 科室遵从率热力图</h2>
+                    <div class="chart-content">
+                        <%- heatmapSvg || '<div class="loading">暂无热力图数据</div>' %>
+                    </div>
+                </div>
+                <div class="chart-card">
+                    <h2>📈 TOP 偏差活动</h2>
+                    <div class="chart-content">
+                        <%- barChartSvg || '<div class="loading">暂无偏差数据</div>' %>
+                    </div>
+                </div>
+            </div>
+
+            <div class="table-card">
+                <h2>🏢 科室维度遵从度详情</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>科室</th>
+                            <th>案例数</th>
+                            <th>遵从率</th>
+                            <th>偏差类型</th>
+                            <th>严重度</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <% if (report.department_summary && report.department_summary.length > 0) { %>
+                            <% report.department_summary.forEach(function(dept) { %>
+                                <tr>
+                                    <td><%= dept.department %></td>
+                                    <td><%= dept.case_count %></td>
+                                    <td class="compliance-rate <%= dept.compliance_rate >= 0.8 ? 'good' : dept.compliance_rate >= 0.6 ? 'warning' : 'danger' %>">
+                                        <%= (dept.compliance_rate * 100).toFixed(1) %>%
+                                    </td>
+                                    <td><%= dept.deviation_types ? dept.deviation_types.join(', ') : '-' %></td>
+                                    <td><%= dept.severity || '-' %></td>
+                                </tr>
+                            <% }); %>
+                        <% } else { %>
+                            <tr>
+                                <td colspan="5" style="text-align: center; color: #666;">暂无数据</td>
+                            </tr>
+                        <% } %>
+                    </tbody>
+                </table>
+            </div>
+        <% } else { %>
+            <div class="error">
+                <h2>⚠️ 暂无报告数据</h2>
+                <p>请先运行分析命令生成数据，或检查数据文件路径。</p>
+            </div>
+        <% } %>
+    </div>
+
+    <script>
+        // Auto-refresh every 30 seconds
+        setTimeout(function() {
+            window.location.reload();
+        }, 30000);
+    </script>
+</body>
+</html>

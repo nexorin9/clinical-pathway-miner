@@ -1,0 +1,978 @@
+{
+  "metadata": {
+    "input_xes": "C:\\Users\\i5\\AppData\\Local\\Temp\\tmpy2l2f058\\input.xes",
+    "pathway_xml": "C:\\Users\\i5\\AppData\\Local\\Temp\\tmpy2l2f058\\pathway.xml",
+    "department": null,
+    "algorithm": "inductive",
+    "timestamp": "2026-04-18T20:49:36.362225",
+    "config_path": null,
+    "hospital_id": null
+  },
+  "status": "success",
+  "pathway_name": "急性阑尾炎",
+  "compliance_rate": 1.0,
+  "conformance_summary": {
+    "total_cases": 100,
+    "compliance_rate": 1.0,
+    "avg_fitness": 1.0,
+    "min_fitness": 1.0,
+    "max_fitness": 1.0,
+    "skipped_activities_summary": {},
+    "extra_activities_summary": {},
+    "results": [
+      {
+        "case_id": "case_000001",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000002",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000003",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000004",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000005",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000006",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000007",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000008",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000009",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000010",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000011",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000012",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000013",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000014",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000015",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000016",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000017",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000018",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000019",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000020",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000021",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000022",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000023",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000024",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000025",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000026",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000027",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000028",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000029",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000030",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000031",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000032",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000033",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000034",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000035",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000036",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000037",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000038",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000039",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000040",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000041",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000042",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000043",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000044",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000045",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000046",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000047",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000048",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000049",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000050",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000051",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000052",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000053",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000054",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000055",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000056",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000057",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000058",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000059",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000060",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000061",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000062",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000063",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000064",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000065",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000066",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000067",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000068",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000069",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000070",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000071",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000072",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000073",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000074",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000075",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000076",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000077",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000078",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000079",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000080",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000081",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000082",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000083",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000084",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000085",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000086",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000087",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000088",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000089",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000090",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000091",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000092",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000093",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000094",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000095",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000096",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000097",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000098",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000099",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      },
+      {
+        "case_id": "case_000100",
+        "fitness": 1.0,
+        "skipped_activities": [],
+        "extra_activities": [],
+        "replay_time": 0.0001901102066040039,
+        "total_activated_transitions": 9,
+        "total_missing_tokens": 0
+      }
+    ]
+  },
+  "department_summary": {
+    "急诊科": {
+      "num_cases": 100,
+      "avg_fitness": 1.0,
+      "min_fitness": 1.0,
+      "max_fitness": 1.0,
+      "compliance_rate": 1.0,
+      "total_skipped": 0,
+      "total_extra": 0,
+      "avg_replay_time": 0.00019011020660400388
+    }
+  },
+  "deviation_report": {
+    "summary": {
+      "total_cases": 100,
+      "deviated_cases": 0,
+      "deviation_rate": 0.0,
+      "total_skipped": 0,
+      "total_extra": 0
+    },
+    "top_deviated_activities": [],
+    "department_summary": {
+      "急诊科": {
+        "num_cases": 100,
+        "deviated_cases": 0,
+        "deviation_rate": 0.0,
+        "avg_fitness": 1.0,
+        "top_skipped": [],
+        "top_extra": []
+      }
+    },
+    "systematic_patterns": [],
+    "severity": {
+      "overall_severity": "normal",
+      "severity_score": 0.0,
+      "compliance_rate": 1.0,
+      "deviation_rate": 0.0,
+      "avg_fitness": 1.0,
+      "total_cases": 100,
+      "deviated_cases": 0,
+      "critical_departments": [],
+      "recommendation": "✅ 整体执行情况良好，继续保持"
+    }
+  },
+  "petri_net_info": {
+    "num_places": 10,
+    "num_transitions": 9,
+    "num_arcs": 18
+  },
+  "config_path": null,
+  "hospital_id": null,
+  "report_id": "ce4e0ece",
+  "created_at": "2026-04-18T20:49:39.166642"
+}

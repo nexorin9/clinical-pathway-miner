@@ -1,0 +1,72 @@
+version: '3.8'
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: clinical-pathway-api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./configs:/app/configs
+    environment:
+      - PM4PY_MAX_CASES=10000
+      - DEFAULT_OUTPUT_DIR=/app/data/outputs
+      - LOG_LEVEL=INFO
+      - SERVER_PORT=8000
+    command: uvicorn src.python.api_server:app --host 0.0.0.0 --port 8000
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    restart: unless-stopped
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: clinical-pathway-web
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./data:/app/data
+      - ./src/typescript/views:/app/src/typescript/views
+    environment:
+      - NODE_ENV=production
+      - API_BASE_URL=http://api:8000
+    command: node dist/web_server.js
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 20s
+    restart: unless-stopped
+
+  # Optional Redis cache for large-scale deployments
+  # redis:
+  #   image: redis:7-alpine
+  #   container_name: clinical-pathway-redis
+  #   ports:
+  #     - "6379:6379"
+  #   volumes:
+  #     - redis_data:/data
+  #   healthcheck:
+  #     test: ["CMD", "redis-cli", "ping"]
+  #     interval: 30s
+  #     timeout: 5s
+  #     retries: 3
+  #   restart: unless-stopped
+
+networks:
+  default:
+    name: clinical-pathway-network
+    driver: bridge

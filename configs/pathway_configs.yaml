@@ -1,0 +1,66 @@
+# 多院区临床路径配置
+# 用于支持多院区/多科室的路径定义映射与分析对比
+
+# 默认配置
+default:
+  # 默认院区ID
+  hospital_id: hospital_a
+  # 默认分析算法
+  algorithm: inductive
+  # 默认偏差阈值
+  deviation_threshold: 0.75
+
+# 院区配置映射
+hospitals:
+  hospital_a:
+    name: "第一院区"
+    pathway_xml: "data/pathway_definitions/acute_appendicitis.xml"
+    departments:
+      - 外科
+      - 内科
+      - 急诊科
+
+  hospital_b:
+    name: "第二院区（南院）"
+    pathway_xml: "data/pathway_definitions/laparoscopic_cholecystectomy.xml"
+    departments:
+      - 外科
+      - 内科
+
+  hospital_c:
+    name: "第三院区（分院）"
+    pathway_xml: "data/pathway_definitions/cap_pneumonia.xml"
+    departments:
+      - 呼吸科
+      - 感染科
+      - 内科
+
+# 路径模板配置（可复用）
+pathway_templates:
+  acute_appendicitis:
+    xml_path: "data/pathway_definitions/acute_appendicitis.xml"
+    default_department: 外科
+    expected_duration_hours: 168
+
+  laparoscopic_cholecystectomy:
+    xml_path: "data/pathway_definitions/laparoscopic_cholecystectomy.xml"
+    default_department: 外科
+    expected_duration_hours: 120
+
+  cap_pneumonia:
+    xml_path: "data/pathway_definitions/cap_pneumonia.xml"
+    default_department: 内科
+    expected_duration_hours: 144
+
+# 多院区对比分析配置
+comparison:
+  enabled: true
+  hospitals:
+    - hospital_a
+    - hospital_b
+  metrics:
+    - compliance_rate
+    - deviation_rate
+    - avg_fitness
+    - severity_score
+  output_format: json

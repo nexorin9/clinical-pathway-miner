@@ -1,0 +1,42 @@
+# 偏差注入配置
+# Deviation injection configuration for clinical pathway simulation
+
+# 基础偏差率配置
+skip_rate: 0.6          # 跳过活动比例 (60% 的案例会跳过关键活动)
+reorder_rate: 0.3       # 重排序比例 (30% 的案例会重排相邻活动)
+insert_extra_rate: 0.3  # 插入额外活动比例 (30% 的案例会插入额外检查)
+delay_rate: 0.5         # 延迟比例 (50% 的案例会有活动延迟执行)
+
+# 案例级别偏差选择概率（决定哪些案例有特定偏差类型）
+case_skip_rate: 0.8     # 80% of cases get SKIP deviation type
+case_reorder_rate: 0.35  # 35% get REORDER
+case_insert_rate: 0.05   # 5% get INSERT_EXTRA (reduce extra activities)
+case_delay_rate: 0.45    # 45% get DELAY
+
+# 节点级别跳过概率（当案例选择了SKIP偏差类型时，每个节点的跳过概率）
+node_skip_rate: 0.9     # 90% of nodes are skipped when SKIP is selected
+
+# 科室维度偏差覆盖
+# 可以为特定科室设置不同的偏差率
+department_overrides:
+  外科:
+    skip_rate: 0.15      # 外科跳过率略高
+    delay_rate: 0.12
+  内科:
+    skip_rate: 0.08
+    reorder_rate: 0.03
+  ICU:
+    delay_rate: 0.05     # ICU 延迟率较低（监护更严密）
+    skip_rate: 0.02
+
+# 严重度阈值配置
+severity_thresholds:
+  critical: 0.7           # 偏差率 > 70% 为严重
+  medium: 0.4            # 偏差率 40%-70% 为中等
+  minor: 0.0             # 偏差率 < 40% 为轻微
+
+# 日志生成配置
+log_generation:
+  default_num_cases: 100  # 默认生成的案例数量
+  start_time_days_ago: 30  # 日志开始时间（相对于当前日期）
+  max_duration_days: 7   # 单个案例最大时长（天）

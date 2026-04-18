@@ -1,0 +1,67 @@
+# Dependencies
+venv/
+.venv/
+node_modules/
+
+# Build artifacts
+dist/
+build/
+coverage/
+*.egg-info/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs and runtime data
+logs/
+*.log
+data/outputs/*.json
+data/outputs/*.html
+data/outputs/*.dot
+data/outputs/*.svg
+
+# Environment files
+.env
+.env.*
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Docker
+Dockerfile*
+docker-compose*.yml
+.docker/
+
+# Test files
+tests/
+*.test.ts
+*.spec.ts
+pytest_output.log
+pytest_cov.log
+.coverage
+
+# Documentation source
+docs/
+*.md
+!README.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.swp

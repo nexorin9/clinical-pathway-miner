@@ -1,0 +1,59 @@
+# Environment
+.env
+venv/
+.venv/
+env/
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+target/
+*.egg-info/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Data and outputs (keep structure, ignore content)
+data/outputs/*
+!data/outputs/.gitkeep
+data/simulated_logs/*
+!data/simulated_logs/.gitkeep
+data/pathway_definitions/*
+!data/pathway_definitions/.gitkeep
+
+# Test coverage
+coverage/
+*.cover
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific
+score.json
+*.bak
+*.cache
